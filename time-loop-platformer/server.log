@@ -1,0 +1,16 @@
+127.0.0.1 - - [15/Aug/2026 04:07:39] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 04:07:39] "GET /css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 04:07:39] "GET /js/UIManager.js HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 04:07:39] "GET /js/Player.js HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 04:07:39] "GET /js/Ghost.js HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 04:07:39] "GET /js/Level.js HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 04:07:39] "GET /js/InputManager.js HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 04:07:39] "GET /js/Game.js HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 04:10:51] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 04:10:51] "GET /css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 04:10:51] "GET /js/Player.js HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 04:10:51] "GET /js/Level.js HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 04:10:51] "GET /js/Ghost.js HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 04:10:51] "GET /js/UIManager.js HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 04:10:51] "GET /js/InputManager.js HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 04:10:51] "GET /js/Game.js HTTP/1.1" 200 -
