@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time-Loop Platformer</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+    </div>
+
+    <script src="js/InputManager.js"></script>
+    <script src="js/Ghost.js"></script>
+    <script src="js/Player.js"></script>
+    <script src="js/Level.js"></script>
+    <script src="js/UIManager.js"></script>
+    <script src="js/Game.js"></script>
+    <script>
+        window.onload = () => {
+            const game = new Game('gameCanvas');
+            game.init();
+        };
+    </script>
+</body>
+</html>
